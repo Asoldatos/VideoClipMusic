@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Music Video Recorder</string>
+
+    <string name="setup_title">Music Video Setup</string>
+    <string name="resolution_label">Recording Resolution</string>
+    <string name="stabilization_label">Video Stabilization</string>
+    <string name="choose_audio">Choose Audio Track</string>
+    <string name="no_audio_selected">No audio file selected</string>
+    <string name="start_session">Start Recording Session</string>
+
+    <string name="btn_record">● Record</string>
+    <string name="btn_stop">■ Stop</string>
+    <string name="btn_finish">Finish &amp; Stitch</string>
+    <string name="clips_recorded">Clips recorded: %1$d</string>
+
+    <string name="stitching_title">Stitching your music video…</string>
+    <string name="stitching_message">Combining clips and syncing audio. Please keep the app open.</string>
+
+    <string name="done_title">Done!</string>
+    <string name="done_message">Your music video was saved to Movies:\n%1$s</string>
+</resources>
